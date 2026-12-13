@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-serif: var(--font-newsreader), Georgia, Cambria, "Times New Roman", serif;
+    --font-sans: var(--font-jakarta), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #f8fafc;
+    color: #0e2540;
+  }
+
+  h1,
+  h2,
+  .font-editorial {
+    font-family: var(--font-serif);
+  }
+}
+
+.hero-atmosphere {
+  background:
+    radial-gradient(60% 70% at 12% 18%, rgba(0, 136, 216, 0.06) 0%, rgba(248, 250, 252, 0) 70%),
+    radial-gradient(50% 60% at 88% 20%, rgba(0, 86, 179, 0.05) 0%, rgba(248, 250, 252, 0) 70%),
+    #f8fafc;
+}
+
+.bento-featured-bg {
+  background: linear-gradient(145deg, #f3f9ff 0%, #ffffff 65%, #eef6ff 100%);
+}
